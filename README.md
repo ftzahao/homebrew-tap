@@ -1,6 +1,11 @@
 # homebrew-tap
 
 ```sh
+# 应用：BrewDesk
+brew install ftzahao/tap/brewdesk
+# 应用：container-desktop
+brew install ftzahao/tap/container-desktop
+
 # 字体：微软雅黑
 brew install ftzahao/tap/font-microsoft-yahei
 # 字体：黑体
