@@ -7,6 +7,8 @@ cask "font-openmono-nerd" do
   desc "OpenMono Nerd 终端字体，含 Nerd Font 图标"
   homepage "https://openmono.com/"
 
+  conflicts_with cask: "font-openmono-all"
+
   font "OpenMonoNerd-#{version}/ttf/OpenMonoNerd-Bold.ttf"
   font "OpenMonoNerd-#{version}/ttf/OpenMonoNerd-BoldItalic.ttf"
   font "OpenMonoNerd-#{version}/ttf/OpenMonoNerd-Italic.ttf"

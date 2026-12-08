@@ -30,4 +30,6 @@ brew install ftzahao/tap/font-openmono
 brew install ftzahao/tap/font-openmono-nerd
 # 字体：OpenMono Kinky
 brew install ftzahao/tap/font-openmono-kinky
+# 字体：OpenMono 全家桶 (三个家族一起装，与上面三个 cask 互斥)
+brew install ftzahao/tap/font-openmono-all
 ```

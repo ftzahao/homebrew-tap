@@ -7,6 +7,8 @@ cask "font-openmono-kinky" do
   desc "OpenMono Kinky 等宽字体，字母异形字形版本"
   homepage "https://openmono.com/"
 
+  conflicts_with cask: "font-openmono-all"
+
   font "OpenMonoKinky-#{version}/ttf/OpenMonoKinky-Black.ttf"
   font "OpenMonoKinky-#{version}/ttf/OpenMonoKinky-BlackItalic.ttf"
   font "OpenMonoKinky-#{version}/ttf/OpenMonoKinky-Bold.ttf"

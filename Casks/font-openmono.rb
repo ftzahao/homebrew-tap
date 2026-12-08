@@ -7,6 +7,8 @@ cask "font-openmono" do
   desc "OpenMono 等宽字体，90 个样式，含编程连字"
   homepage "https://openmono.com/"
 
+  conflicts_with cask: "font-openmono-all"
+
   font "OpenMono-#{version}/ttf/OpenMono-Black.ttf"
   font "OpenMono-#{version}/ttf/OpenMono-BlackItalic.ttf"
   font "OpenMono-#{version}/ttf/OpenMono-Bold.ttf"
