@@ -1,6 +1,6 @@
 cask "container-desktop" do
-    version "0.3.1"
-    sha256 "2f2003494cc600c533734921b4301ba1fc9a17806e89d121571e0b3c9ff9dabe"
+    version "0.20.0"
+    sha256 "ed614365606ad1fd58b17dd1949e163e8ccb0b499d6950ff05271a345088a8f7"
 
     url "https://github.com/sembsa/ContainerDesktop/releases/download/v#{version}/ContainerDesktop.dmg",
         verified: "github.com/sembsa/ContainerDesktop/"
