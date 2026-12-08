@@ -24,4 +24,10 @@ brew install ftzahao/tap/font-mi-sans-l3
 brew install ftzahao/tap/font-mi-sans-tc
 # 字体：MiSans Latin (拉丁文)
 brew install ftzahao/tap/font-mi-sans-latin
+# 字体：OpenMono
+brew install ftzahao/tap/font-openmono
+# 字体：OpenMono Nerd (终端图标字体)
+brew install ftzahao/tap/font-openmono-nerd
+# 字体：OpenMono Kinky
+brew install ftzahao/tap/font-openmono-kinky
 ```
